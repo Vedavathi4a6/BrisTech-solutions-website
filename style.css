@@ -117,7 +117,7 @@ background: linear-gradient(90deg, #3B82F6 0%, #22D3EE 100%);
 .logo-title {
   font-weight: 700;
   font-size: 1.1rem;
-  color: var(--text-dark);
+
 }
 
 .logo-subtitle {
